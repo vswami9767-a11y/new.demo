@@ -1,4 +1,4 @@
 # new.demo
-this is my firt git repository
+this is my first git repository
 <br>
 author - vedant swami
